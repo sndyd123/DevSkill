@@ -1,5 +1,5 @@
 # DevSkill
 
-GitHub - Light-City/CPlusPlusThings: C++那些事
-
-GitHub - killop/anything_about_game: A wonderful list of Game Development resources.
+- [GitHub - Light-City/CPlusPlusThings：C++ 那些事](https://github.com/Light-City/CPlusPlusThings)
+- 
+- [GitHub - killop/anything_about_game：Game Development resources](https://github.com/killop/anything_about_game)
